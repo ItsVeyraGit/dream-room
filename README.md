@@ -1,10 +1,12 @@
 # Dream Room
 
-Dream Room is a Persian-language student web project for planning and furnishing a room.
+Dream Room is a room planner for sketching a floor plan and trying out furniture in 3D. Veyra built it for the Entrepreneurship competition with a little help from the team.
 
 [Visit Dream Room](https://dream-room.ir/website/home.html)
 
-![Dream Room homepage in Persian](preview.png)
+![Updated Dream Room homepage in English](preview.png)
+
+The preview shows the local bilingual update with a Persian and English language switch.
 
 ## Features
 
